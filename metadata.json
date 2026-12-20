@@ -1,0 +1,6 @@
+{
+  "name": "QMap – Bản đồ du lịch thông minh Quy Nhơn",
+  "description": "Khám phá Quy Nhơn, tìm kiếm địa điểm du lịch và ẩm thực, trực quan hóa các thuật toán BFS, DFS, Dijkstra và A*, biểu diễn tri thức Frame và suy diễn luật IF–THEN.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

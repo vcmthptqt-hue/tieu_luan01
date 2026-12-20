@@ -1,0 +1,167 @@
+{
+  "id": "essay-graph-demo-6",
+  "mode": "academic",
+  "title": "Đồ thị học thuật 6 đỉnh (S, A, B, C, D, E)",
+  "subtitle": "Dữ liệu minh họa phục vụ mô phỏng BFS, DFS, Dijkstra và A*",
+  "dataStatus": "demo",
+  "sourceLabel": "Dữ liệu minh họa — chờ đối chiếu tệp gốc tieu-luan.pdf",
+  "lastUpdated": "2026-12-20",
+  "defaultStart": "S",
+  "defaultGoal": "D",
+  "nodes": [
+    {
+      "id": "S",
+      "name": "Quảng trường Nguyễn Tất Thành",
+      "shortLabel": "S · Quảng trường",
+      "latitude": 13.7689,
+      "longitude": 109.2228,
+      "heuristic": 6.5,
+      "x": 140,
+      "y": 290,
+      "area": "Trung tâm Quy Nhơn",
+      "description": "Điểm xuất phát (START) tại trung tâm ven biển đường Nguyễn Tất Thành."
+    },
+    {
+      "id": "A",
+      "name": "Ngã tư Nguyễn Huệ – Xuân Diệu",
+      "shortLabel": "A · Xuân Diệu",
+      "latitude": 13.7768,
+      "longitude": 109.2305,
+      "heuristic": 5.8,
+      "x": 380,
+      "y": 130,
+      "area": "Khu vực Xuân Diệu",
+      "description": "Nút giao ven biển nối khu ẩm thực Xuân Diệu và trục trung tâm."
+    },
+    {
+      "id": "B",
+      "name": "Khu vực Tháp Đôi",
+      "shortLabel": "B · Tháp Đôi",
+      "latitude": 13.7916,
+      "longitude": 109.2122,
+      "heuristic": 4.8,
+      "x": 650,
+      "y": 130,
+      "area": "Trung tâm Quy Nhơn",
+      "description": "Nút giao phía bắc gần di tích Chăm Pa Tháp Đôi."
+    },
+    {
+      "id": "C",
+      "name": "Nút giao Ngô Mây – Tây Sơn",
+      "shortLabel": "C · Tây Sơn",
+      "latitude": 13.7582,
+      "longitude": 109.2134,
+      "heuristic": 4.2,
+      "x": 450,
+      "y": 420,
+      "area": "Trung tâm Quy Nhơn",
+      "description": "Trục kết nối nhanh về phía nam hướng Ghềnh Ráng Tiên Sa."
+    },
+    {
+      "id": "D",
+      "name": "Ghềnh Ráng Tiên Sa",
+      "shortLabel": "D · Ghềnh Ráng",
+      "latitude": 13.7495,
+      "longitude": 109.2225,
+      "heuristic": 0.0,
+      "x": 840,
+      "y": 290,
+      "area": "Ghềnh Ráng",
+      "description": "Điểm đích (GOAL) tại khu danh thắng Ghềnh Ráng Tiên Sa."
+    },
+    {
+      "id": "E",
+      "name": "Phố ẩm thực Ngô Văn Sở",
+      "shortLabel": "E · Ngô Văn Sở",
+      "latitude": 13.7825,
+      "longitude": 109.2055,
+      "heuristic": 6.0,
+      "x": 270,
+      "y": 290,
+      "area": "Trung tâm Quy Nhơn",
+      "description": "Nút giao gần phố ẩm thực Ngô Văn Sở, nhánh phụ phía tây."
+    }
+  ],
+  "edges": [
+    {
+      "id": "e_SA",
+      "from": "S",
+      "to": "A",
+      "distanceMeters": 1200,
+      "estimatedDurationSeconds": 210,
+      "directed": false,
+      "roadName": "Đường Xuân Diệu",
+      "source": "demo-essay-6"
+    },
+    {
+      "id": "e_SC",
+      "from": "S",
+      "to": "C",
+      "distanceMeters": 3100,
+      "estimatedDurationSeconds": 420,
+      "directed": false,
+      "roadName": "Đường An Dương Vương",
+      "source": "demo-essay-6"
+    },
+    {
+      "id": "e_SE",
+      "from": "S",
+      "to": "E",
+      "distanceMeters": 2200,
+      "estimatedDurationSeconds": 330,
+      "directed": false,
+      "roadName": "Đường Nguyễn Thái Học",
+      "source": "demo-essay-6"
+    },
+    {
+      "id": "e_AB",
+      "from": "A",
+      "to": "B",
+      "distanceMeters": 2200,
+      "estimatedDurationSeconds": 300,
+      "directed": false,
+      "roadName": "Đường Trần Hưng Đạo",
+      "source": "demo-essay-6"
+    },
+    {
+      "id": "e_AC",
+      "from": "A",
+      "to": "C",
+      "distanceMeters": 2600,
+      "estimatedDurationSeconds": 360,
+      "directed": false,
+      "roadName": "Đường Nguyễn Tất Thành",
+      "source": "demo-essay-6"
+    },
+    {
+      "id": "e_CD",
+      "from": "C",
+      "to": "D",
+      "distanceMeters": 4500,
+      "estimatedDurationSeconds": 600,
+      "directed": false,
+      "roadName": "Đường Hàn Mặc Tử",
+      "source": "demo-essay-6"
+    },
+    {
+      "id": "e_BD",
+      "from": "B",
+      "to": "D",
+      "distanceMeters": 5000,
+      "estimatedDurationSeconds": 690,
+      "directed": false,
+      "roadName": "Đường Hoàng Văn Thụ",
+      "source": "demo-essay-6"
+    },
+    {
+      "id": "e_EB",
+      "from": "E",
+      "to": "B",
+      "distanceMeters": 3500,
+      "estimatedDurationSeconds": 480,
+      "directed": false,
+      "roadName": "Đường Trần Phú",
+      "source": "demo-essay-6"
+    }
+  ]
+}
