@@ -27,16 +27,20 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 22
-          cache: npm
 
       - name: Install dependencies
-        run: npm ci
+        run: |
+          if [ -f package-lock.json ]; then
+            npm ci --legacy-peer-deps --no-audit --no-fund
+          else
+            npm install --legacy-peer-deps --no-audit --no-fund
+          fi
 
       - name: TypeScript check
         run: npm run lint
 
       - name: Run unit tests
-        run: npx --yes tsx --test tests/algorithms.test.ts tests/knowledge.test.ts
+        run: npx tsx --test tests/algorithms.test.ts tests/knowledge.test.ts
 
       - name: Build production bundle
         run: npm run build
